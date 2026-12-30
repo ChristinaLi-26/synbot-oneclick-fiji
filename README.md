@@ -1,6 +1,6 @@
 # synbot-oneclick-fiji
 
-Helpers that make the [Syn_Bot](https://github.com/) synapse-colocalization macro for Fiji/ImageJ run **in one click on a whole experiment folder** (confocal `.lif` files organised by brain region).
+Helpers that make the [Syn_Bot](https://www.protocols.io/view/quantifying-synaptic-colocalizations-with-synbot-m-kxygx9rjog8j/v1) synapse-colocalization macro for Fiji/ImageJ run **in one click on a whole experiment folder** (confocal `.lif` files organised by brain region).
 
 | File | Purpose |
 |---|---|
@@ -10,4 +10,4 @@ Helpers that make the [Syn_Bot](https://github.com/) synapse-colocalization macr
 
 Fixed settings used: 2-channel RG colocalization, rolling ball 30 px, Gaussian σ = 0.57, manual threshold (Otsu-dark start), whole-image ROI, circular approximation, minimum puncta 4 px.
 
-Syn_Bot itself (Savage, Ramirez, Wang) is third-party and is **not** included; install it and respect its licence. `OneClick_wrapper.ijm` is not standalone.
+Syn_Bot itself (Savage, Ramirez, Wang) is third-party and is **not** included; install it by following the protocol linked above and respect its licence. `OneClick_wrapper.ijm` is not standalone.
